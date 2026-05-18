@@ -1,0 +1,19 @@
+{
+  "name": "bot-record",
+  "version": "1.0.0",
+  "description": "Bot Discord qui rejoint un salon vocal et se met en sourdine au démarrage",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.5.0"
+  }
+}
